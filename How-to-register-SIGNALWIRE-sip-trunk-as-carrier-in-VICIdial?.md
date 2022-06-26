@@ -29,6 +29,10 @@ Dialplan Entry:
 exten => 98042221111,1,AGI(agi://127.0.0.1:4577/call_log)
 exten => 98042221111,2,Dial(${TESTSIPTRUNK}/+18042221111,,To)
 exten => 98042221111,3,Hangup
+
+exten => 9.,1,AGI(agi://127.0.0.1:4577/call_log)
+exten => 9.,2,Dial(${TESTSIPTRUNK}/+1{EXTEN:1},,To)
+exten => 9.,3,Hangup
 ```
 
 Generate SSL Cert: 
