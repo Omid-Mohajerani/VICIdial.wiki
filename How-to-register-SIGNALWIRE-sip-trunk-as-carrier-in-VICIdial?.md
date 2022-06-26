@@ -1,6 +1,7 @@
 Registration String:
+```
 register => testvicidial:yourpassword@omid-3b54775746f0.sip.signalwire.com
-
+```
 Account Entry:
 ```
 [testvicidial]
