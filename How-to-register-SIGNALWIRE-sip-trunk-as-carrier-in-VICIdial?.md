@@ -1,3 +1,6 @@
+[![SignalWire as SIP carrier in VICIdial](https://raw.githubusercontent.com/Omid-Mohajerani/VICIdial/main/screenshots/01_VICIdial_SignalWire.png)](https://www.youtube.com/watch?v=4RBHBDTshdc)
+
+
 Registration String:
 ```
 register => testvicidial:yourpassword@omid-3b54775746f0.sip.signalwire.com
