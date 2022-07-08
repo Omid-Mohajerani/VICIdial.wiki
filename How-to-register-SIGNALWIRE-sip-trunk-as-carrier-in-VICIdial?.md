@@ -43,6 +43,8 @@ Generate SSL Cert:
 ```
 wget https://raw.githubusercontent.com/asterisk/asterisk/master/contrib/scripts/ast_tls_cert
 
+chmod 777 ast_tls_cert
+
 ./ast_tls_cert  -C pbx.omid.blog -O "Omid blog" -d /etc/asterisk/keys
 ```
 
