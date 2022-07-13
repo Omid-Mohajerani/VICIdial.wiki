@@ -47,6 +47,7 @@ chmod 777 ast_tls_cert
 
 ./ast_tls_cert  -C pbx.omid.blog -O "Omid blog" -d /etc/asterisk/keys
 ```
+pbx.omid.blog is the FQDN that you can set with using command "yast lan" in hostname part.
 
 sip.conf:
 
