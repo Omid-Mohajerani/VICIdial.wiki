@@ -39,13 +39,21 @@ exten => 9.,2,Dial(${TESTSIPTRUNK}/+1{EXTEN:1},,To)
 exten => 9.,3,Hangup
 ```
 
+add hostname to /etc/hosts 
+
+vim /etc/hosts
+
+127.0.0.1 pbx
+
+above hostname will be used in below command for generating SSL CERT
+
 Generate SSL Cert: 
 ```
 wget https://raw.githubusercontent.com/asterisk/asterisk/master/contrib/scripts/ast_tls_cert
 
 chmod 777 ast_tls_cert
 
-./ast_tls_cert  -C pbx.omid.blog -O "Omid blog" -d /etc/asterisk/keys
+./ast_tls_cert  -C pbx.omid.blog -O "pbx" -d /etc/asterisk/keys
 ```
 pbx.omid.blog is the FQDN that you can set with using command "yast lan" in hostname part.
 
