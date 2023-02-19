@@ -8,7 +8,7 @@ That's because VICIdial does not Log the calls with a "CONGESTION" response with
 
 ![](https://github.com/Omid-Mohajerani/VICIdial/blob/main/screenshots/VICIDIAL_NIS_02.png?raw=true)
 
-And now VICIdial marks Not in Service Calls as "ADCT" or "Auto Dial Disconnected Number"
+And now VICIdial marks Not in Service Calls as "ADCT" or "Disconnected Number Temporary"
 
 ![](https://github.com/Omid-Mohajerani/VICIdial/blob/main/screenshots/VICIDIAL_NIS_03.png?raw=true)
 
