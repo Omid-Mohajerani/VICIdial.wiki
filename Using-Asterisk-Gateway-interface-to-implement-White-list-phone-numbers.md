@@ -40,9 +40,8 @@ wget -c https://raw.githubusercontent.com/Omid-Mohajerani/VICIdial/main/agi-scri
 ```
 asterisk -rx "dialplan reload"
 ```
-## WARNING
-- ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) `If you have huge list of numbers in your vicidial list it will add a delay as it wants to search in database to check if its exists or not `
+## - ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png)  WARNING
 
 ```diff
-- If you have huge list of numbers in your vicidial list it will add a delay as it wants to search in database to check if its exists or not
+If you have huge list of numbers in your VICIdial lists it will add a delay for incoming calls as it wants to search in database to check if the CALLERID exists or not.
 ```
