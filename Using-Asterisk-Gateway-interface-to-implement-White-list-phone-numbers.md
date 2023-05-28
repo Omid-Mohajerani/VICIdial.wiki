@@ -26,6 +26,10 @@ wget -c https://raw.githubusercontent.com/Omid-Mohajerani/VICIdial/main/agi-scri
 wget -c https://raw.githubusercontent.com/Omid-Mohajerani/VICIdial/main/agi-scripts/phpagi.php
 wget -c https://raw.githubusercontent.com/Omid-Mohajerani/VICIdial/main/agi-scripts/whitelist.php 
 ```
+## Reload asterisk DialPlan
+```
+asterisk -rx "dialplan reload"
+```
 
 ```php
 #!/usr/bin/php -q
