@@ -20,7 +20,7 @@ exten => _X.,n,Hangup()
 to:
 ```
 [trunkinbound]
-exten => _X.,1,AGI(/usr/src/agi-scripts/whitelist.php,${CALLERID})
+exten => _X.,1,AGI(/usr/src/agi-scripts/whitelist.php,${CALLERID(num)})
 exteb => _X.,n,AGI(agi-DID_route.agi)
 exten => _X.,n,Hangup()
 ```
