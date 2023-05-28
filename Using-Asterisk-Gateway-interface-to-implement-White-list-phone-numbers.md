@@ -22,9 +22,9 @@ mkdir agi-scripts
 ```
 ## Copy agi scirpts  in /usr/src/agi-scripts 
 ```
-wget -c https://github.com/Omid-Mohajerani/VICIdial/blob/main/agi-scripts/phpagi-asmanager.php
-wget -c https://github.com/Omid-Mohajerani/VICIdial/blob/main/agi-scripts/phpagi.php
-wget -c https://github.com/Omid-Mohajerani/VICIdial/blob/main/agi-scripts/whitelist.php 
+wget -c https://raw.githubusercontent.com/Omid-Mohajerani/VICIdial/main/agi-scripts/phpagi-asmanager.php
+wget -c https://raw.githubusercontent.com/Omid-Mohajerani/VICIdial/main/agi-scripts/phpagi.php
+wget -c https://raw.githubusercontent.com/Omid-Mohajerani/VICIdial/main/agi-scripts/whitelist.php 
 ```
 
 ```php
