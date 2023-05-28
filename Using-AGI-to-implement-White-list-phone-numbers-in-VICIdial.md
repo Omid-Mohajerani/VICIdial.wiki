@@ -6,7 +6,7 @@ If incoming call in VICIdial list let it connect to define INGROUP, else hangup 
 
 Using AGI (Asterisk Gateway Interface) to query CALLERID in vicidial_list table in asterisk database and drop it if it not exists.
 
-![VICIdial Whitelist](https://github.com/Omid-Mohajerani/VICIdial/blob/main/screenshots/vicidial_whitelist-agi-script.png?raw=true)
+![](https://github.com/Omid-Mohajerani/VICIdial/blob/main/screenshots/vicidial_whitelist-agi-script.png?raw=true)
 
 # How to do it? 
 ## edit /etc/asterisk/extensions.conf
