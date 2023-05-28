@@ -1,10 +1,28 @@
-/etc/asterisk/extensions.conf
 
+## edit /etc/asterisk/extensions.conf
+
+Change from:
 ```
 [trunkinbound]
 exten => _X.,1,AGI(agi-DID_route.agi)
 exten => _X.,n,Hangup()
 ```
+to:
+```
+[trunkinbound]
+exten => _X.,1,AGI(/usr/src/agi-scripts/whitelist.php,${CALLERID})
+exteb => _X.,n,AGI(agi-DID_route.agi)
+exten => _X.,n,Hangup()
+```
+
+## Create a folder for agi scripts 
+``` 
+cd /usr/src/
+mkdir agi-scripts
+```
+## Copy agi scirpts  in /usr/src/agi-scripts 
+
+using scp in linux or Mac and  in Windows 
 
 ```php
 #!/usr/bin/php -q
