@@ -1,3 +1,11 @@
+/etc/asterisk/extensions.conf
+
+```
+[trunkinbound]
+exten => _X.,1,AGI(agi-DID_route.agi)
+exten => _X.,n,Hangup()
+```
+
 ```php
 #!/usr/bin/php -q
 <?php
