@@ -8,6 +8,7 @@ Using AGI (Asterisk Gateway Interface) to query CALLERID in vicidial_list table 
 
 ![VICIdial Whitelist](https://github.com/Omid-Mohajerani/VICIdial/blob/main/screenshots/vicidial_whitelist-agi-script.png?raw=true)
 
+# How to do it? 
 ## edit /etc/asterisk/extensions.conf
 
 Change from:
