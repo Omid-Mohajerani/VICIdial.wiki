@@ -1,3 +1,12 @@
+## REQUIREMENT: 
+
+If incoming call in VICIdial list let it connect to define INGROUP, else hangup the call. 
+
+## SOLUTION:
+
+Using AGI (Asterisk Gateway Interface) to query CALLERID in vicidial_list table in asterisk database and drop it if it not exists.
+
+
 
 ## edit /etc/asterisk/extensions.conf
 
