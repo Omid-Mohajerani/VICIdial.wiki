@@ -42,3 +42,7 @@ asterisk -rx "dialplan reload"
 ```
 ## WARNING
 - ![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) `If you have huge list of numbers in your vicidial list it will add a delay as it wants to search in database to check if its exists or not `
+
+```diff
+- If you have huge list of numbers in your vicidial list it will add a delay as it wants to search in database to check if its exists or not
+```
