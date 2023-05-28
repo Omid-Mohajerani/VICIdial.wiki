@@ -21,8 +21,9 @@ cd /usr/src/
 mkdir agi-scripts
 ```
 ## Copy agi scirpts  in /usr/src/agi-scripts 
-
-using scp in linux or Mac and  in Windows 
+```
+git clone 
+```
 
 ```php
 #!/usr/bin/php -q
