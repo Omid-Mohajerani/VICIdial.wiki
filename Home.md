@@ -34,3 +34,5 @@
 
 [How to backup VICIdial and Restore the Backup in VICIdial?](https://www.youtube.com/watch?v=_FMj0sitazU)
 
+[Using AGI to implement White list phone numbers in VICIdial](https://github.com/Omid-Mohajerani/VICIdial/wiki/Using-AGI-to-implement-White-list-phone-numbers-in-VICIdial)
+
