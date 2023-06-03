@@ -1,3 +1,6 @@
+## Related Video: 
+[https://www.youtube.com/watch?v=8lM8AaTdJPU](https://www.youtube.com/watch?v=8lM8AaTdJPU)
+
 ## REQUIREMENT: 
 
 If incoming call in VICIdial list let it connect to define INGROUP, else hangup the call. 
