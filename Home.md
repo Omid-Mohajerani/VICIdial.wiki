@@ -36,4 +36,4 @@
 
 [Using AGI to implement White list phone numbers in VICIdial](https://github.com/Omid-Mohajerani/VICIdial/wiki/Using-AGI-to-implement-White-list-phone-numbers-in-VICIdial)
 
-[[Installing VICIDial on DigitalOcean (The easy way)](https://www.patreon.com/posts/installing-on-83499727)
+[Installing VICIDial on DigitalOcean (The easy way)](https://www.patreon.com/posts/installing-on-83499727)
