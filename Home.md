@@ -39,3 +39,5 @@
 [Installing VICIDial on DigitalOcean (The easy way)](https://www.patreon.com/posts/installing-on-83499727)
 
 [Adding SignalWire as Carrier in VICIDial ( Step by Step)](https://www.patreon.com/posts/adding-as-in-by-88857331)
+
+[How to enable Agent Soundboard in VICIdial?](https://www.patreon.com/posts/how-to-enable-in-89062396)
