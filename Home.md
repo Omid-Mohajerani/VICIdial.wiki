@@ -1,3 +1,5 @@
+[Access to All Videos](https://www.patreon.com/omidmohajerani)
+
 [How to install VICIBOX ? ](https://www.youtube.com/watch?v=JZSXp8RI7vk&list=PLcrU7LQXdqpe8FJtxIRdWnbolxmbx8MYZ)
 
 [How to add phones to VICIdial ? ](https://www.youtube.com/watch?v=oNnYQvvfug8&list=PLcrU7LQXdqpe8FJtxIRdWnbolxmbx8MYZ&index=2)
