@@ -38,6 +38,15 @@ git clone https://github.com/asterisk/aeap-speech-to-text.git
 cd aeap-speech-to-text/
 npm install 
 ```
+## Enable Google Cloud Speech API 
+
+## Authorise the Gcloud CLI
+```shell
+gcloud init
+gcloud auth login
+```
+
+
 
 
 
