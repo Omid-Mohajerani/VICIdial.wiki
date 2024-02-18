@@ -44,6 +44,9 @@ npm install
 ## Authorise the Gcloud CLI
 ```shell
 gcloud init
+```
+For relogin
+```shell
 gcloud auth login
 ```
 ## Edit aeap.conf
