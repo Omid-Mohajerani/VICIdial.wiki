@@ -39,13 +39,35 @@ cd aeap-speech-to-text/
 npm install 
 ```
 ## Enable Google Cloud Speech API 
+[Google Cloud Console](https://console.cloud.google.com/)
 
 ## Authorise the Gcloud CLI
 ```shell
 gcloud init
 gcloud auth login
 ```
+## Edit aep.conf
+```shell
+[my-speech-to-text]
+type=client
+codecs=!all,ulaw
+url=ws://127.0.0.1:9099
+protocol=speech_to_text
+```
 
+### Dialplan
+```
+exten => 550,1,NoOp()
+	same => n,Answer()
+	same => n,SpeechCreate(my-speech-to-text)
+	same => n,SpeechStart()
+	same => n,SpeechBackground(beep)
+	same => n,Verbose(0,${SPEECH_TEXT(0)})
+        same => n,Wait(1)         
+        same => n,SpeechBackground({SPEECH_TEXT(0)})
+	same => n,SpeechDestroy()
+	same => n,Hangup()
+```
 
 
 
