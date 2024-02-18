@@ -28,7 +28,4 @@ make install
 make samples
 make config
 asterisk
-asterisk -rvvvvvvv
-core show version 
-exit
 ```
