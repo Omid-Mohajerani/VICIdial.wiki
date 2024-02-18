@@ -45,9 +45,9 @@ npm install
 ```shell
 gcloud init
 ```
-For relogin
+set default login
 ```shell
-gcloud auth login
+gcloud auth application-default login
 ```
 ## Edit aeap.conf
 ```shell
