@@ -46,7 +46,7 @@ npm install
 gcloud init
 gcloud auth login
 ```
-## Edit aep.conf
+## Edit aeap.conf
 ```shell
 [my-speech-to-text]
 type=client
