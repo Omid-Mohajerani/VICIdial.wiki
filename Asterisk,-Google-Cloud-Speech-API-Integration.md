@@ -60,16 +60,16 @@ protocol=speech_to_text
 
 ### Dialplan
 ```
+[internal]
 exten => 550,1,NoOp()
-	same => n,Answer()
-	same => n,SpeechCreate(my-speech-to-text)
-	same => n,SpeechStart()
-	same => n,SpeechBackground(beep)
-	same => n,Verbose(0,${SPEECH_TEXT(0)})
-        same => n,Wait(1)         
-        same => n,SpeechBackground({SPEECH_TEXT(0)})
-	same => n,SpeechDestroy()
-	same => n,Hangup()
+        same => n,Answer()
+        same => n,SpeechCreate(my-speech-to-text)
+        same => n,SpeechStart()
+        same => n,SpeechBackground(hello-world)
+        same => n,Verbose(0,${SPEECH_TEXT(0)})
+        same => n,NoOP( --- ${SPEECH_TEXT(0)} ----- )
+        same => n,SpeechDestroy()
+        same => n,Hangup()
 ```
 
 
